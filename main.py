@@ -1,17 +1,24 @@
-"""Write the one-line pajama excuse to /output/entry.txt."""
+"""Write the one-line pajamas excuse to /output/entry.txt."""
 
 import os
 
 ENTRY = (
-    "I sat on the bed to put my socks on at 8 a.m., woke up at noon "
-    "still holding one sock, and by then the pajamas had seniority."
+    "The delivery guy has seen me in these pajamas three days straight, "
+    "so changing now would make it a whole thing."
 )
 
 
 def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(ENTRY + "\n")
+    output_dir = "/output"
+    try:
+        os.makedirs(output_dir, exist_ok=True)
+        path = os.path.join(output_dir, "entry.txt")
+        with open(path, "w", encoding="utf-8") as handle:
+            handle.write(ENTRY + "\n")
+    except OSError:
+        os.makedirs("output", exist_ok=True)
+        with open(os.path.join("output", "entry.txt"), "w", encoding="utf-8") as handle:
+            handle.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
