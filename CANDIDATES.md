@@ -22,3 +22,8 @@ has a social lock-in mechanism (three days of being seen makes changing the
 weird move), and the last clause is how a person actually talks. Candidate 2
 is simpler but thinner, 3 and 7 are personification jokes the field will
 have in bulk, and 8 is an aphorism with no scene in it.
+
+Finisher review: local run writes the winner as one 111-character line.
+An independent read-only Codex review against the same scoring order also
+said keep the exact line: no fatal flaw, and no structural change was
+clearly stronger than the escalating-commitment mechanism. Entry unchanged.
